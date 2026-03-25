@@ -160,6 +160,9 @@ export const isInsForgeCloudProject = () => {
 };
 
 export const getBackendUrl = () => {
+  if (import.meta.env.VITE_API_BASE_URL) {
+    return import.meta.env.VITE_API_BASE_URL.replace(/\/$/, '');
+  }
   const isHttp = window.location.protocol === 'http:';
   return isHttp ? 'http://localhost:7130' : window.location.origin;
 };
