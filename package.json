@@ -8,7 +8,6 @@
     "frontend",
     "auth",
     "shared-schemas",
-    "mcp",
     "ui"
   ],
   "scripts": {
